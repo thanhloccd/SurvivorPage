@@ -257,6 +257,12 @@
       background: rgba(255, 255, 255, 0.04);
     }
 
+    .button.store {
+      color: #ecf8ff;
+      border: 1px solid rgba(216, 229, 242, 0.2);
+      background: rgba(216, 229, 242, 0.08);
+    }
+
     .button:hover {
       transform: translateY(-2px);
     }
@@ -541,6 +547,40 @@
       gap: 10px;
     }
 
+    .store-links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+      font-family: Verdana, Geneva, sans-serif;
+    }
+
+    .store-link {
+      display: block;
+      padding: 15px 16px;
+      border: 1px solid rgba(255, 229, 166, 0.2);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.045);
+      color: #fff6dc;
+      font-size: 13px;
+      font-weight: 700;
+      transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+    }
+
+    .store-link span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 400;
+    }
+
+    .store-link:hover {
+      transform: translateY(-2px);
+      border-color: rgba(247, 201, 107, 0.42);
+      background: rgba(255, 255, 255, 0.075);
+    }
+
     footer {
       display: flex;
       flex-wrap: wrap;
@@ -584,7 +624,8 @@
 
       .hero,
       .section-grid,
-      .support-card {
+      .support-card,
+      .store-links {
         grid-template-columns: 1fr;
       }
 
@@ -654,6 +695,8 @@
         </p>
         <div class="actions">
           <a class="button primary" href="mailto:thanhloccdgame@gmail.com,thanhloccd@gmail.com?subject=Summoner%20Survivor%20Support">Contact Support</a>
+          <a class="button store" href="https://play.google.com/store/apps/details?id=com.ThanhLoc.Survivor" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a class="button store" href="https://apps.apple.com/vn/app/oh-survivor/id6748753862" target="_blank" rel="noopener noreferrer">App Store</a>
           <a class="button secondary" href="PrivacyPolicy.html">Read Privacy Policy</a>
         </div>
       </div>
@@ -689,6 +732,23 @@
         <h2>Response Time</h2>
         <p>Support requests are typically reviewed within 1-2 business days.</p>
       </article>
+    </section>
+
+    <section class="support-card" aria-label="Download Summoner Survivor">
+      <div>
+        <h2>Play The Game</h2>
+        <p>Download Summoner Survivor on your mobile device from the official store links below.</p>
+        <div class="store-links">
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=com.ThanhLoc.Survivor" target="_blank" rel="noopener noreferrer">
+            Google Play
+            <span>Android devices</span>
+          </a>
+          <a class="store-link" href="https://apps.apple.com/vn/app/oh-survivor/id6748753862" target="_blank" rel="noopener noreferrer">
+            App Store
+            <span>iPhone and iPad</span>
+          </a>
+        </div>
+      </div>
     </section>
 
     <section id="support" class="support-card" aria-label="Contact support">
