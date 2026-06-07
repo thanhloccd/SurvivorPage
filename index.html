@@ -7,17 +7,17 @@
   <title>Summoner Survivor - Support</title>
   <style>
     :root {
-      --bg: #10151f;
-      --bg-deep: #080b10;
-      --gold: #f7c96b;
-      --gold-soft: #ffe5a6;
-      --ember: #f26f46;
-      --mist: #d8e5f2;
-      --muted: #8fa2b8;
-      --panel: rgba(18, 27, 42, 0.78);
-      --panel-strong: rgba(24, 36, 56, 0.92);
-      --line: rgba(255, 229, 166, 0.22);
-      --shadow: 0 28px 90px rgba(0, 0, 0, 0.45);
+      --bg: #f3e8c6;
+      --bg-deep: #8fd3e8;
+      --gold: #efb84a;
+      --gold-soft: #fff0b8;
+      --ember: #ee7f55;
+      --mist: #24324a;
+      --muted: #627189;
+      --panel: rgba(250, 244, 226, 0.88);
+      --panel-strong: rgba(248, 239, 216, 0.94);
+      --line: rgba(219, 139, 72, 0.2);
+      --shadow: 0 22px 62px rgba(54, 91, 125, 0.14);
     }
 
     * {
@@ -34,9 +34,10 @@
       color: var(--mist);
       font-family: Georgia, 'Times New Roman', serif;
       background:
-        radial-gradient(circle at 18% 12%, rgba(247, 201, 107, 0.24), transparent 28%),
-        radial-gradient(circle at 82% 10%, rgba(242, 111, 70, 0.2), transparent 30%),
-        linear-gradient(135deg, var(--bg-deep), var(--bg) 48%, #141c2b);
+        radial-gradient(circle at 16% 10%, rgba(255, 255, 255, 0.48), transparent 18%),
+        radial-gradient(circle at 78% 16%, rgba(239, 184, 74, 0.18), transparent 27%),
+        radial-gradient(circle at 88% 78%, rgba(238, 127, 85, 0.12), transparent 30%),
+        linear-gradient(145deg, var(--bg-deep) 0%, #cfeef4 38%, var(--bg) 76%, #eecda9 100%);
       overflow-x: hidden;
     }
 
@@ -46,10 +47,10 @@
       inset: 0;
       pointer-events: none;
       background-image:
-        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+        linear-gradient(rgba(38, 73, 103, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(38, 73, 103, 0.045) 1px, transparent 1px);
       background-size: 44px 44px;
-      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent 75%);
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.28), transparent 78%);
     }
 
     a {
@@ -77,7 +78,7 @@
       right: 4%;
       width: 120px;
       height: 120px;
-      background: radial-gradient(circle, rgba(247, 201, 107, 0.45), transparent 68%);
+      background: radial-gradient(circle, rgba(239, 184, 74, 0.24), transparent 68%);
     }
 
     .orb.two {
@@ -85,7 +86,7 @@
       left: -34px;
       width: 170px;
       height: 170px;
-      background: radial-gradient(circle, rgba(242, 111, 70, 0.32), transparent 70%);
+      background: radial-gradient(circle, rgba(89, 194, 153, 0.2), transparent 70%);
       animation-delay: -3s;
     }
 
@@ -113,8 +114,8 @@
       height: 42px;
       border: 1px solid var(--line);
       border-radius: 14px;
-      background: linear-gradient(145deg, rgba(247, 201, 107, 0.18), rgba(242, 111, 70, 0.08));
-      box-shadow: inset 0 0 24px rgba(247, 201, 107, 0.12);
+      background: linear-gradient(145deg, #fff4c6, #f1c96c);
+      box-shadow: inset 0 0 24px rgba(255, 255, 255, 0.3), 0 10px 24px rgba(219, 139, 72, 0.13);
     }
 
     .brand-mark svg {
@@ -141,9 +142,9 @@
     }
 
     nav a:hover {
-      color: var(--gold-soft);
+      color: #b95c3e;
       border-color: var(--line);
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(255, 255, 255, 0.58);
     }
 
     .hero {
@@ -178,7 +179,7 @@
       width: 310px;
       height: 310px;
       border-radius: 50%;
-      background: conic-gradient(from 210deg, transparent, rgba(247, 201, 107, 0.24), rgba(242, 111, 70, 0.18), transparent);
+      background: conic-gradient(from 210deg, transparent, rgba(239, 184, 74, 0.2), rgba(92, 210, 255, 0.14), transparent);
     }
 
     .eyebrow {
@@ -186,7 +187,7 @@
       align-items: center;
       gap: 10px;
       margin: 0 0 24px;
-      color: var(--gold-soft);
+      color: #b95c3e;
       font-family: Verdana, Geneva, sans-serif;
       font-size: 12px;
       font-weight: 700;
@@ -206,7 +207,7 @@
       z-index: 1;
       max-width: 740px;
       margin: 0;
-      color: #fff6dc;
+      color: #21314d;
       font-size: clamp(48px, 8vw, 92px);
       line-height: 0.9;
       letter-spacing: -0.06em;
@@ -217,7 +218,7 @@
       z-index: 1;
       max-width: 610px;
       margin: 26px 0 0;
-      color: #c2d0dd;
+      color: #53647a;
       font-family: Verdana, Geneva, sans-serif;
       font-size: clamp(16px, 2vw, 19px);
       line-height: 1.75;
@@ -246,21 +247,21 @@
     }
 
     .button.primary {
-      color: #201508;
+      color: #2a1706;
       background: linear-gradient(135deg, var(--gold-soft), var(--gold) 58%, var(--ember));
-      box-shadow: 0 14px 36px rgba(247, 201, 107, 0.26);
+      box-shadow: 0 14px 34px rgba(219, 139, 72, 0.2);
     }
 
     .button.secondary {
-      color: var(--gold-soft);
+      color: #b95c3e;
       border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(250, 244, 226, 0.78);
     }
 
     .button.store {
-      color: #ecf8ff;
-      border: 1px solid rgba(216, 229, 242, 0.2);
-      background: rgba(216, 229, 242, 0.08);
+      color: #214a72;
+      border: 1px solid rgba(67, 177, 218, 0.26);
+      background: rgba(214, 239, 244, 0.66);
     }
 
     .button:hover {
@@ -274,218 +275,50 @@
       min-height: 420px;
       overflow: hidden;
       border-radius: 34px;
-      border: 1px solid rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.48);
       background:
-        linear-gradient(160deg, rgba(247, 201, 107, 0.18), transparent 28%),
-        linear-gradient(20deg, rgba(242, 111, 70, 0.22), transparent 34%),
-        rgba(11, 16, 25, 0.78);
+        radial-gradient(circle at 28% 20%, rgba(255, 255, 255, 0.26), transparent 24%),
+        linear-gradient(160deg, rgba(239, 184, 74, 0.16), transparent 32%),
+        linear-gradient(20deg, rgba(98, 210, 255, 0.1), transparent 38%),
+        rgba(241, 230, 205, 0.78);
       box-shadow: var(--shadow);
     }
 
     .visual-card::before {
       content: '';
       position: absolute;
-      inset: auto -20% -34% -20%;
-      height: 46%;
-      border-radius: 50% 50% 0 0;
-      background:
-        radial-gradient(circle at 28% 28%, rgba(255, 255, 255, 0.14), transparent 9%),
-        radial-gradient(circle at 72% 22%, rgba(255, 255, 255, 0.12), transparent 8%),
-        linear-gradient(180deg, rgba(69, 124, 70, 0.5), rgba(28, 62, 52, 0.86));
-    }
-
-    .cartoon-stage {
-      position: relative;
-      width: min(330px, 78vw);
-      height: 330px;
-      transform: translateY(-16px);
-    }
-
-    .summoner {
-      position: absolute;
-      left: 50%;
-      top: 52%;
-      width: 132px;
-      height: 168px;
-      transform: translate(-50%, -50%);
-      animation: bob 3.2s ease-in-out infinite;
-      z-index: 3;
-    }
-
-    .hood {
-      position: absolute;
-      left: 13px;
-      top: 0;
-      width: 106px;
-      height: 116px;
-      border: 5px solid #332014;
-      border-radius: 54% 54% 42% 42%;
-      background: linear-gradient(145deg, #ffd66f, #f08d3c);
-      box-shadow: 0 14px 0 rgba(0, 0, 0, 0.16);
-    }
-
-    .face {
-      position: absolute;
-      left: 31px;
-      top: 30px;
-      width: 70px;
-      height: 64px;
-      border: 4px solid #332014;
-      border-radius: 44% 44% 50% 50%;
-      background: #ffe2b3;
-    }
-
-    .face::before,
-    .face::after {
-      content: '';
-      position: absolute;
-      top: 24px;
-      width: 9px;
-      height: 13px;
-      border-radius: 999px;
-      background: #182438;
-    }
-
-    .face::before {
-      left: 18px;
-    }
-
-    .face::after {
-      right: 18px;
-    }
-
-    .body {
-      position: absolute;
-      left: 22px;
-      top: 94px;
-      width: 88px;
-      height: 68px;
-      border: 5px solid #332014;
-      border-radius: 28px 28px 18px 18px;
-      background: linear-gradient(145deg, #5ec4ff, #2556b3);
-    }
-
-    .staff {
-      position: absolute;
-      right: 0;
-      top: 22px;
-      width: 12px;
-      height: 150px;
-      border: 4px solid #332014;
-      border-radius: 999px;
-      background: #8a5438;
-      transform: rotate(12deg);
-      transform-origin: bottom;
-    }
-
-    .staff::before {
-      content: '';
-      position: absolute;
-      left: 50%;
-      top: -26px;
-      width: 42px;
-      height: 42px;
-      border: 4px solid #332014;
-      border-radius: 50%;
-      background: radial-gradient(circle at 35% 30%, #fff8ca 0 18%, #ffd85f 19% 50%, #f27b42 51%);
-      box-shadow: 0 0 34px rgba(247, 201, 107, 0.72);
-      transform: translateX(-50%);
-    }
-
-    .monster {
-      position: absolute;
-      width: 78px;
-      height: 62px;
-      border: 4px solid #241814;
-      border-radius: 45% 45% 38% 38%;
-      background: linear-gradient(145deg, #9ce46f, #3c9a58);
-      box-shadow: 0 10px 0 rgba(0, 0, 0, 0.14);
-      animation: wobble 2.6s ease-in-out infinite;
-      z-index: 2;
-    }
-
-    .monster::before,
-    .monster::after {
-      content: '';
-      position: absolute;
-      top: 23px;
-      width: 9px;
-      height: 12px;
-      border-radius: 999px;
-      background: #121820;
-    }
-
-    .monster::before {
-      left: 19px;
-    }
-
-    .monster::after {
-      right: 19px;
-    }
-
-    .monster.left {
-      left: 0;
-      bottom: 38px;
-      transform: rotate(-7deg);
-    }
-
-    .monster.right {
-      right: 0;
-      bottom: 56px;
-      width: 70px;
-      height: 56px;
-      background: linear-gradient(145deg, #ff8f78, #c73d52);
-      animation-delay: -1.1s;
-      transform: rotate(7deg);
-    }
-
-    .magic-ring {
-      position: relative;
-      left: 50%;
-      top: 64%;
-      width: 250px;
-      aspect-ratio: 1;
-      border-radius: 50%;
-      border: 1px solid rgba(247, 201, 107, 0.35);
-      background:
-        radial-gradient(circle, rgba(255, 229, 166, 0.18) 0 10%, transparent 11%),
-        conic-gradient(from 90deg, transparent, rgba(247, 201, 107, 0.28), transparent, rgba(242, 111, 70, 0.24), transparent);
-      animation: spin 18s linear infinite;
-      transform: translate(-50%, -50%);
-      opacity: 0.82;
+      inset: 0;
       z-index: 1;
+      background:
+        linear-gradient(180deg, rgba(13, 20, 38, 0.08), transparent 38%),
+        linear-gradient(0deg, rgba(13, 20, 38, 0.18), transparent 48%);
+      pointer-events: none;
     }
 
-    .magic-ring::before,
-    .magic-ring::after {
-      content: '';
+    .game-bg {
       position: absolute;
-      inset: 13%;
-      border: 1px solid rgba(255, 229, 166, 0.24);
-      transform: rotate(45deg);
-    }
-
-    .magic-ring::after {
-      inset: 29%;
-      border-radius: 50%;
-      transform: none;
-      background: radial-gradient(circle, rgba(247, 201, 107, 0.42), rgba(242, 111, 70, 0.18), transparent 70%);
-      box-shadow: 0 0 80px rgba(247, 201, 107, 0.35);
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transform: scale(1.02);
     }
 
     .floating-note {
       position: absolute;
+      z-index: 2;
       right: 24px;
       bottom: 24px;
       max-width: 230px;
       padding: 18px;
-      border: 1px solid rgba(255, 229, 166, 0.24);
+      border: 1px solid rgba(219, 139, 72, 0.22);
       border-radius: 22px;
-      background: rgba(8, 11, 16, 0.62);
+      background: rgba(241, 230, 205, 0.9);
       font-family: Verdana, Geneva, sans-serif;
       font-size: 13px;
       line-height: 1.55;
-      color: #c6d2de;
+      color: #53647a;
     }
 
     .section-grid {
@@ -504,7 +337,7 @@
     .info-card h2,
     .support-card h2 {
       margin: 0 0 12px;
-      color: #fff6dc;
+      color: #21314d;
       font-size: 24px;
       letter-spacing: -0.03em;
     }
@@ -534,7 +367,7 @@
       min-height: 46px;
       padding: 0 18px;
       border-radius: 999px;
-      color: #201508;
+      color: #2a1706;
       background: var(--gold);
       font-family: Verdana, Geneva, sans-serif;
       font-size: 13px;
@@ -558,10 +391,10 @@
     .store-link {
       display: block;
       padding: 15px 16px;
-      border: 1px solid rgba(255, 229, 166, 0.2);
+      border: 1px solid rgba(219, 139, 72, 0.2);
       border-radius: 18px;
-      background: rgba(255, 255, 255, 0.045);
-      color: #fff6dc;
+      background: rgba(250, 244, 226, 0.78);
+      color: #21314d;
       font-size: 13px;
       font-weight: 700;
       transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
@@ -577,8 +410,8 @@
 
     .store-link:hover {
       transform: translateY(-2px);
-      border-color: rgba(247, 201, 107, 0.42);
-      background: rgba(255, 255, 255, 0.075);
+      border-color: rgba(219, 139, 72, 0.34);
+      background: rgba(250, 244, 226, 0.94);
     }
 
     footer {
@@ -588,7 +421,7 @@
       gap: 12px;
       margin-top: 28px;
       padding: 22px 2px 0;
-      color: rgba(216, 229, 242, 0.58);
+      color: rgba(46, 69, 95, 0.7);
       font-family: Verdana, Geneva, sans-serif;
       font-size: 12px;
     }
@@ -611,6 +444,7 @@
       0%, 100% { translate: 0 0; }
       50% { translate: 0 -9px; }
     }
+
 
     @media (max-width: 860px) {
       header {
@@ -688,7 +522,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-card">
         <p class="eyebrow">Official Support Page</p>
-        <h1 id="hero-title">Summon. Survive. Repeat.</h1>
+        <h1 id="hero-title">Summon. Survive. Chaos.</h1>
         <p class="subtitle">
           Summoner Survivor is a mobile survival action game where players use archery, magic,
           and summoning powers to defeat endless waves of monsters.
@@ -701,18 +535,8 @@
         </div>
       </div>
 
-      <div class="visual-card" aria-label="Cartoon summoner fighting monsters illustration">
-        <div class="cartoon-stage" aria-hidden="true">
-          <div class="magic-ring"></div>
-          <div class="monster left"></div>
-          <div class="monster right"></div>
-          <div class="summoner">
-            <div class="hood"></div>
-            <div class="face"></div>
-            <div class="body"></div>
-            <div class="staff"></div>
-          </div>
-        </div>
+      <div class="visual-card" aria-label="Summoner Survivor game artwork">
+        <img class="game-bg" src="assets/summoner-survivor-bg.png" alt="Summoner Survivor hero surrounded by monsters" />
         <div class="floating-note">
           Need help with a bug, payment issue, feedback, or gameplay problem? Send us the details and your device information.
         </div>
