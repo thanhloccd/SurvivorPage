@@ -205,6 +205,31 @@ button {
   gap: 10px;
 }
 
+.social-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: rgba(24, 119, 242, 0.16);
+  border: 1px solid rgba(59, 130, 246, 0.38);
+  color: #60a5fa;
+  transition: transform 180ms ease, background 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.social-icon-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.social-icon-btn:hover {
+  transform: translateY(-1px);
+  background: rgba(24, 119, 242, 0.32);
+  border-color: rgba(96, 165, 250, 0.72);
+  color: #ffffff;
+}
+
 .lang-switch {
   display: inline-flex;
   padding: 3px;
@@ -1488,6 +1513,36 @@ button {
 
 .email-link:hover {
   color: var(--mint);
+}
+
+.social-row .fb-svg {
+  color: #60a5fa;
+}
+
+.fb-follow-chip {
+  background: rgba(24, 119, 242, 0.2);
+  border-color: rgba(96, 165, 250, 0.42);
+  color: #93c5fd;
+}
+
+.fb-follow-chip:hover {
+  background: rgba(24, 119, 242, 0.35);
+  border-color: rgba(147, 197, 253, 0.75);
+  color: #ffffff;
+}
+
+.store-btn-facebook {
+  background: linear-gradient(135deg, rgba(24, 119, 242, 0.26), rgba(37, 99, 235, 0.16));
+  border-color: rgba(96, 165, 250, 0.45);
+}
+
+.store-btn-facebook:hover {
+  background: linear-gradient(135deg, rgba(24, 119, 242, 0.42), rgba(37, 99, 235, 0.28));
+  border-color: rgba(147, 197, 253, 0.8);
+}
+
+.store-btn-facebook .store-icon {
+  color: #60a5fa;
 }
 
 .copy-btn {

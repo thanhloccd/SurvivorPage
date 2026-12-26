@@ -8,6 +8,7 @@
       navRealms: 'Realms',
       navUpdate: 'Shadow Arena',
       navSupport: 'Support',
+      navFacebook: 'Facebook Community',
       navPrivacy: 'Privacy Policy',
       navTerms: 'Terms & Conditions',
       navDownload: 'Play Free',
@@ -114,6 +115,8 @@
       contactCardDesc:
         'To help us resolve your issue faster, please include your <strong>device model</strong>, <strong>iOS / Android version</strong>, <strong>in-game account email or ID</strong>, and a short description or screenshot of what happened.',
       copyBtn: 'Copy',
+      fbFollowBtn: 'Follow',
+      fbJoinOn: 'JOIN COMMUNITY',
       copiedToast: 'Copied email to clipboard',
       devLabel: 'Developer',
       legalLabel: 'Legal & Ads',
@@ -142,6 +145,7 @@
       navRealms: 'Vùng đất',
       navUpdate: 'Đấu Trường Bóng Ma',
       navSupport: 'Hỗ trợ',
+      navFacebook: 'Cộng đồng Facebook',
       navPrivacy: 'Chính sách bảo mật',
       navTerms: 'Điều khoản',
       navDownload: 'Tải miễn phí',
@@ -248,6 +252,8 @@
       contactCardDesc:
         'Để được hỗ trợ nhanh nhất, vui lòng gửi kèm <strong>dòng máy</strong>, <strong>phiên bản iOS / Android</strong>, <strong>email hoặc ID tài khoản trong game</strong> và mô tả ngắn hoặc ảnh chụp lỗi.',
       copyBtn: 'Sao chép',
+      fbFollowBtn: 'Theo dõi',
+      fbJoinOn: 'THAM GIA CỘNG ĐỒNG',
       copiedToast: 'Đã sao chép email',
       devLabel: 'Nhà phát triển',
       legalLabel: 'Pháp lý & Quảng cáo',
